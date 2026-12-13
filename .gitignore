@@ -1,0 +1,5 @@
+# Fondos generados (se regeneran con: python3 assets/gen_wallpaper.py)
+assets/*.png
+
+# artefactos
+*.log
